@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> MORTGAGE CALCULATOR</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="app">
+            <div class="left">
+                <div class="header">
+                    <h1>Mortgage Calculator</h1>
+                    <span class="clear">Clear All</span>
+                </div>
+
+                <label>Mortgage Amount</label>
+                <input type="text"placeholder="Enter Mortgage Amount"/>
+                <div class="row">
+                    <div class="field">
+                        <label>Mortgage Term (Years)</label>
+                        <input type="text" name="term"placeholder="years"/>
+                    </div>
+                    <div class="field">
+                        <label>Interest Rate</label>
+                        <input type="text" name="rate" placeholder="%"/>
+
+                    </div>
+
+                </div>
+                
+                <div class="mortgage-type">
+                    <label class="type-box">
+                        <input type="radio" name="mortgage" checked/>
+                        <span class="custom-radio"></span>
+                        Repayment
+                    </label>
+                    <label class="type-box">
+                        <input type="radio" name="mortgage"/>
+                        <span class="custom-radio"></span>
+                        Interest Only
+                    </label>
+                </div> 
+
+
+                <button class="calculate">Calculate</button>
+
+            </div>
+            <div class="right">
+                <img src="image.png" alt="Calculator Illustration">
+                <h3>Your results</h3>
+                <p>
+                    Enter your details on the left to see your monthly mortgage
+                    payments and total cost.
+                </p>
+            </div>
+
+        </div>
+    </body>
+</html>
